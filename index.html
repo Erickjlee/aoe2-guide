@@ -3007,6 +3007,7 @@ window.AOE_ROLEPAGE = function (X) {
 
   var uiState = {
     uniqueExpanded: false,
+    uniqueForCiv: "", // 上次決定展開與否時的對手文明
     mobilePickerOpen: false,
     searchOpen: false,
     searchActiveIdx: 0,
@@ -3819,6 +3820,12 @@ window.AOE_ROLEPAGE = function (X) {
       }
       otherBox.appendChild(otherGrid);
       dom.unitGridRoot.appendChild(otherBox);
+    }
+
+    // 選了對手文明時特殊兵種只剩幾種,自動展開;沒選就收合。之後手動開關照使用者的,直到換文明
+    if (uiState.uniqueForCiv !== state.enemyCiv) {
+      uiState.uniqueForCiv = state.enemyCiv;
+      uiState.uniqueExpanded = Boolean(state.enemyCiv);
     }
 
     if (uniqueLines.length > 0) {
