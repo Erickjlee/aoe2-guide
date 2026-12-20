@@ -2,7 +2,7 @@
 
 世紀帝國2 決定版的兵種反制、文明優勢與文明相剋查詢。
 
-**網站：** https://erickjlee.github.io/aoe2-guide/
+**網站：** https://lerler-aoe2-guide.pages.dev/
 
 也可以下載 `index.html`，離線用瀏覽器打開。
 
